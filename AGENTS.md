@@ -8,7 +8,7 @@
 - `data/`：本地数据、样例输入；默认不提交敏感内容（见 `.gitignore`）。
 - `test/`：自动化测试与测试辅助代码。
 - `doc/`：设计说明、决策记录、教训沉淀（如 `LEARNINGS.md`）。
-- `chat/`：每次**新对话**一篇 Markdown 归档（用户提示与 Agent 结论），含序号与时间，详见 `chat/README.md`。
+- `chat/`：每次**新对话**一篇 Markdown 归档（用户提示与 Agent 结论），文件名须含**序号、主题与时间**，详见 `chat/README.md`。
 
 ## 协作原则摘要
 
