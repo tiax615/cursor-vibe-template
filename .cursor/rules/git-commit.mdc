@@ -1,0 +1,11 @@
+---
+description: Git 提交信息格式（中文简述）
+alwaysApply: true
+---
+
+# Git 提交规范
+
+- 格式：`类型: 简述`（**一行**；简述为**简洁中文**）。
+- **类型**须为常见约定之一，例如：`feat`、`fix`、`docs`、`style`、`refactor`、`test`、`chore`、`perf`、`ci`、`build` 等；与 [Conventional Commits](https://www.conventionalcommits.org/) 对齐，但说明用中文。
+- **禁止**在提交说明中使用无意义占位或过长正文；需要细节可写 body，首行仍遵守上述格式。
+- 示例：`feat: 增加导出接口`、`fix: 修复空指针崩溃`、`docs: 补充 AGENTS 运行说明`。

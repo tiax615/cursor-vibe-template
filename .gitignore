@@ -1,0 +1,20 @@
+# 环境与本机密钥
+.env
+.env.local
+*.pem
+
+# 常见构建/缓存（按栈增删）
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+node_modules/
+dist/
+build/
+*.o
+*.exe
+.vscode/
+.idea/
+
+# 若 `data/` 含敏感或超大文件，可改为忽略并保留 `data/.gitkeep`
+# data/**
